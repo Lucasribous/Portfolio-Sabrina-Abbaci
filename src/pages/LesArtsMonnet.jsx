@@ -75,6 +75,7 @@ export default function LesArtsMonnet() {
                   controls
                   preload="none"
                   playsInline
+                  volume ={0.25}
                 >
                   Votre navigateur ne prend pas en charge la balise vidéo.
                 </video>
