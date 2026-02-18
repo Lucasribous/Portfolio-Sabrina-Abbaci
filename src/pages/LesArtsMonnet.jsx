@@ -70,7 +70,7 @@ export default function LesArtsMonnet() {
             <section className="project-video">
                 <video
                   className="project-video-player"
-                  src="https://videos2.sendvid.com/9b/7e/5g8cnhob.mp4?validfrom=1770313448&validto=1770327848&rate=250k&ip=78.116.141.127&hash=nVDwqpkKIPWzTPFAX8IeeQvXSBk%3D"
+                  src="https://res.cloudinary.com/dfjeo3mz0/video/upload/v1771444379/festival-monnet_qb6rzy.mp4"
                   poster={FestivalMonnetPoster}
                   controls
                   preload="none"
