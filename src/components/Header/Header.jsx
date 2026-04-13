@@ -1,4 +1,3 @@
-import React from "react";
 // import CSS depuis src/styles/components
 import "./Header.css";
 

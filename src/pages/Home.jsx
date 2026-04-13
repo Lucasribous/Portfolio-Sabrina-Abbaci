@@ -1,9 +1,10 @@
 import "../styles/index.css";
-import Header from "../components/Header/Header";
-import MarqueeText from "../components/MarqueeText/MarqueeText";
-import ThreeSpans from "../components/ThreeSpans/ThreeSpans";
-import Carousel from "../components/Carousel/Carousel";
-import ShinyText from '../components/ShinyText/ShinyText';
+import Header from '../components/Header/Header.jsx';
+import MarqueeText from '../components/MarqueeText/MarqueeText.jsx';
+import ThreeSpans from '../components/ThreeSpans/ThreeSpans.jsx';
+import Carousel from '../components/Carousel/Carousel.jsx';
+import ShinyText from '../components/ShinyText/ShinyText.jsx';
+import { Link } from 'react-router-dom';
 
 // import images depuis src/assets
 import headerImg from "../assets/header.png";
@@ -18,7 +19,6 @@ import slide6 from "../assets/packshot-mockup.png";
 import slide7 from "../assets/barbie-detournement.png";
 import slide8 from "../assets/danielle.png";
 import slide9 from "../assets/rubrique-love.png";
-import { Link } from "react-router-dom";
 
 export default function App() {
   const headerImage = { src: headerImg, alt: "Portfolio Sabrina Abbaci" };

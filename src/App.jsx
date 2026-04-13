@@ -1,19 +1,22 @@
-// src/App.jsx
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Home from "./pages/Home";
-import Gallery from "./pages/Gallery";
-import BookCovers from "./pages/BookCovers";
-import VingtAns from "./pages/VingtAns";
-import Trajectoire from "./pages/Trajectoire";
-import DessinDigital from "./pages/DessinDigital";
-import Packshot from "./pages/Packshot";
-import LesArtsMonnet from "./pages/LesArtsMonnet";
-import Diosa from "./pages/Diosa";
-import LaLampe from "./pages/LaLampe";
-import Contact from "./pages/Contact";
-import Threshold from "./pages/Threshold";
-import SugaSuga from "./pages/SugaSuga";
-import Photoshoot from "./pages/Photoshoot";
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+
+import Home from './pages/Home.jsx';
+import Gallery from './pages/Gallery.jsx';
+import BookCovers from './pages/BookCovers.jsx';
+import VingtAns from './pages/VingtAns.jsx';
+import Trajectoire from './pages/Trajectoire.jsx';
+import DessinDigital from './pages/DessinDigital.jsx';
+import Packshot from './pages/Packshot.jsx';
+import LesArtsMonnet from './pages/LesArtsMonnet.jsx';
+import Diosa from './pages/Diosa.jsx';
+import SugaSuga from './pages/SugaSuga.jsx';
+import Threshold from './pages/Threshold.jsx';
+import LaLampe from './pages/LaLampe.jsx';
+import Photoshoot from './pages/Photoshoot.jsx';
+import Contact from './pages/Contact.jsx';
+import SnowAngelPage from './pages/SnowAngel.jsx';
+import Visualizer from './pages/Visualizer.jsx';
+import ProjetFinEtude from './pages/ProjetFinEtude.jsx';
 
 export default function App() {
   return (
@@ -32,6 +35,9 @@ export default function App() {
         <Route path="/galerie/threshold" element={<Threshold />} />
         <Route path="/galerie/la-lampe" element={<LaLampe />} />
         <Route path="/galerie/photoshoot" element={<Photoshoot />} />
+        <Route path="/galerie/snow-angel" element={<SnowAngelPage />} />
+        <Route path="/galerie/visualizer" element={<Visualizer />} />
+        <Route path="/galerie/projet-fin-etude" element={<ProjetFinEtude />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
     </Router>

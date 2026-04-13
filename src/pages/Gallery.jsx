@@ -1,8 +1,8 @@
 import "../styles/index.css";
-import Masonry from "../components/Masonry/Masonry";
-import ASCIIText from "../components/ASCIIText/ASCIIText";
-import ShinyText from "../components/ShinyText/ShinyText";
-import { Link } from "react-router-dom";
+import ASCIIText from "../components/ASCIIText/ASCIIText.jsx";
+import Masonry from "../components/Masonry/Masonry.jsx";
+import { Link } from 'react-router-dom';
+import ShinyText from '../components/ShinyText/ShinyText.jsx';
 
 import BookCovers from "../assets/domestic-banana.png";
 import VingtAns from "../assets/collage-demultiplication.png";
@@ -15,6 +15,9 @@ import LaLampe from "../assets/la-lampe.png";
 import SugaSuga from "../assets/suga-suga.png";
 import Threshold from "../assets/threshold-mockup.png";
 import Photoshoot from "../assets/photoshoot1.png";
+import SnowAngel from "../assets/snowangel.png";
+import Visualizer from "../assets/visualizer.png";
+import ProjetFinEtudes from "../assets/poster-video-fin-etudes.png";
 
 
 const items = [
@@ -29,6 +32,9 @@ const items = [
   { id: "9", img: LaLampe, url: "/galerie/la-lampe" },
   { id: "10", img: Diosa, url: "/galerie/diosa" },
   { id: "11", img: Photoshoot, url: "/galerie/photoshoot" },
+  { id: "12", img: SnowAngel, url: "/galerie/snow-angel" },
+  { id: "13", img: Visualizer, url: "/galerie/visualizer" },
+  { id: "14", img: ProjetFinEtudes, url: "/galerie/projet-fin-etude" }
 ];
 
 export default function Gallery() {

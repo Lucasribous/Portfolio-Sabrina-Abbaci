@@ -1,4 +1,3 @@
-import React from "react";
 // correction : CSS component dans src/styles/components
 import "./MarqueeText.css";
 

@@ -1,10 +1,9 @@
 import "../styles/index.css";
 import "../styles/projets.css";
+import { Link } from 'react-router-dom';
+import SplitText from "../components/SplitText/SplitText.jsx";
+import ShinyText from '../components/ShinyText/ShinyText.jsx';
 
-import SplitText from "../components/SplitText/SplitText";
-import ShinyText from "../components/ShinyText/ShinyText";
-import { Link } from "react-router-dom";
-import { useNavigate } from 'react-router-dom';
 
 import Back from "../assets/back.png";
 import Diosa from "../assets/diosa.png";
@@ -17,7 +16,6 @@ export default function DiosaPage() {
         // no-op for now — put analytics / state changes here if needed
         // console.log('SplitText animation complete');
     };
-    const navigate = useNavigate();
 
     return (
         <main className="page-diosa">

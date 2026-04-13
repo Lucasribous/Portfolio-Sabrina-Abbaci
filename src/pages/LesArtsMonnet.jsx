@@ -1,14 +1,12 @@
 import "../styles/index.css";
 import "../styles/projets.css";
+import { Link } from 'react-router-dom';
+import SplitText from "../components/SplitText/SplitText.jsx";
+import ShinyText from '../components/ShinyText/ShinyText.jsx';
 
-import SplitText from "../components/SplitText/SplitText";
-import ShinyText from "../components/ShinyText/ShinyText";
-import { Link } from "react-router-dom";
-import { useNavigate } from 'react-router-dom';
 
 import Back from "../assets/back.png";
 import LesArtsMonnetImage from "../assets/les-arts-monnet.png";
-import FestivalMonnetVideo from "../assets/festival-monnet.mp4";
 import FestivalMonnetPoster from "../assets/festival-monnet.png";
 
 export default function LesArtsMonnet() {
@@ -17,7 +15,6 @@ export default function LesArtsMonnet() {
         // no-op for now — put analytics / state changes here if needed
         // console.log('SplitText animation complete');
     };
-    const navigate = useNavigate();
 
     return (
         <main className="page les-arts-monnet">
