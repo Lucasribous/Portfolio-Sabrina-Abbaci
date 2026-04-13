@@ -1,0 +1,396 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.page-header {
+  position: relative;      /* conteneur de référence pour l'overlay */
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 0.5rem;
+}
+
+/* image du header centrée et responsive (reste dans le flux) */
+.GoBack {
+  width: 10%;
+  height: auto;
+}
+
+.project-title {
+  /* variable par défaut — change cette variable pour ajuster uniquement ce titre */
+  --la-title-size: 4rem; /* desktop default */
+  font-size: var(--la-title-size);
+  font-weight: 800; /* équivalent de font-extrabold */
+  line-height: 1;
+  text-align: center;
+  width: 100%;
+  height: auto;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.project-subtitle {
+  font-size: var(--la-subtitle-size);
+  font-weight: 500; /* équivalent de font-medium */
+  text-align: center;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.titre {
+  margin-top: 1rem;
+  margin-bottom: 4rem;
+}
+
+
+.project-image-section {
+  display: flex;
+  justify-content: center; /* centre horizontalement */
+  align-items: center;     /* centre verticalement si la section a une hauteur */
+  text-align: center;
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.project-image {
+  display: block;
+  margin: 0 auto;        /* fallback centrage */
+  width: min(640px, 85%); /* ajuste la largeur max visuelle */
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  border-radius: 3px;
+}
+
+.project-image-4 {
+  width: min(640px, 85%);
+  height: auto;
+  display: block;
+  margin: 0 auto; /* centre horizontalement */
+  justify-content: center;
+  align-items: center;
+  border-radius: 3px;
+}
+
+.project-description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #f19fd3;
+  width: 100%;
+}
+
+.text {
+  width: 80%;
+  margin: 0 auto;
+  font-size: 1rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+.project-video {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center; /* centre horizontalement */
+  align-items: center;     /* centre verticalement si la section a une hauteur */
+  margin-bottom: 1.5rem;
+}
+
+.project-video-player {
+  display: block;
+  width: 80%;
+  height: auto;
+  border-radius: 3px;
+}
+
+.video-description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #f19fd3;
+  width: 100%;
+}
+
+.shiny-link {
+  background-color: rgba(22, 22, 22, 0.75);
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+  border-color: #f19fd3;
+  border-style: solid;
+  border-width: 1px;
+  margin-bottom: 1rem;
+}
+
+.project-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* bouton gauche à gauche, bouton droit à droite */
+  gap: 1rem;
+  width: 100%;
+  max-width: 900px; /* contrôle la largeur du groupe — ajuste si besoin */
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+.project-nav .shiny-link {
+  display: inline-flex;      /* assure que le lien s'adapte au contenu */
+  align-items: center;
+  text-decoration: none;
+  margin-top: 3rem;
+}
+
+/* optionnel : forcer le positionnement gauche/droite si tu veux tailles fixes */
+.project-nav .shiny-link:first-child { justify-self: flex-start; }
+.project-nav .shiny-link:last-child  { justify-self: flex-end; }
+
+/* responsive examples — ajuste comme tu veux */
+@media (min-width: 640px) {
+  .project-title { --la-title-size: 5.5rem; } /* sm+ */
+}
+@media (min-width: 1024px) {
+  .project-title { --la-title-size: 7rem; } /* lg+ */
+}
+
+.three-images {
+  /* remove any gap so images touch */
+  --three-images-gap: 0.5rem;
+
+  display: flex;
+  flex-wrap: nowrap; /* keep on one line when possible */
+  justify-content: center;
+  align-items: center;
+  gap: var(--three-images-gap);
+  width: 85%;
+  margin: 0 auto;          /* centre horizontalement la ligne d'images */
+  padding: 0;
+  box-sizing: border-box;
+  margin-bottom: 1.5rem;
+}
+
+/* each figure takes exactly one third of the row (accounts for gap variable) */
+.project-image-item {
+  flex: 0 0 calc((100% - (2 * var(--three-images-gap))) / 3);
+  max-width: calc((100% - (2 * var(--three-images-gap))) / 3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/* force the img to fill its box with no extra spacing */
+.project-image-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover; /* fills the container; change to 'contain' if you need full image visible */
+  border-radius: 3px;
+  margin: 0;
+}
+
+.project-image-alt {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+
+}
+
+/* override spécifique pour l'image moodboard afin qu'elle fasse 85% */
+.project-image-section .project-image-4,
+.project-image-section .project-image-item .project-image-4 {
+  width: 85%;
+  max-width: 640px;
+  display: block;
+  margin: 0 auto;
+  height: auto;
+  object-fit: contain; /* ne pas cropper l'image */
+}
+
+/* aligner 3 images sur une ligne sans caption (DessinDigital.jsx) */
+.three-images-no-caption {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: stretch; /* children take same height */
+  gap: var(--three-images-gap, 0.5rem);
+  width: min(1100px, 90%);
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0;
+  padding-bottom: 1.5rem;
+}
+
+.three-images-no-caption > img {
+  flex: 0 0 calc((100% - (2 * var(--three-images-gap, 0.5rem))) / 3);
+  max-width: calc((100% - (2 * var(--three-images-gap, 0.5rem))) / 3);
+  width: 100%;
+  height: auto; /* same height for all images */
+  object-fit: cover; /* crop to fill box; use 'contain' to avoid cropping */
+  display: block;
+  margin: 0;
+  border-radius: 3px;
+}
+
+.two-images-no-caption {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: stretch; /* children take same height */
+  gap: var(--three-images-gap, 0.5rem);
+  width: min(1100px, 90%);
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0;
+  padding-bottom: 1.5rem;
+}
+
+.two-images-no-caption > img {
+  flex: 0 0 calc((100% - (2 * var(--three-images-gap, 0.5rem))) / 2);
+  max-width: calc((100% - (2 * var(--three-images-gap, 0.5rem))) / 2);
+  width: 100%;
+  height: auto; /* same height for all images */
+  object-fit: cover; /* crop to fill box; use 'contain' to avoid cropping */
+  display: block;
+  margin: 0;
+  border-radius: 3px;
+}
+
+.ThreeSpans {
+  margin-bottom: 0;
+}
+
+.sabrina-section {
+  display: flex;
+  justify-content: center; /* centre horizontalement */
+  align-items: center;     /* centre verticalement si la section a une hauteur */
+  text-align: center;
+  width: 100%;
+  padding-bottom: 1.5rem;
+  margin: 0 auto;
+}
+
+.cv-image {
+  display: block;
+  margin: 0 auto;        /* fallback centrage */
+  width: min(640px, 90%); /* ajuste la largeur max visuelle */
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  border-radius: 3px;
+}
+.cv-download-section {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.sabrina-contact {
+  padding-bottom: 3rem;
+  width: 80%;
+  text-align: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #f19fd3;
+  width: 90%;
+}
+
+.lucasribous-credit-section {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* Force le rendu "mobile" sur grand écran : centre et limite la largeur */
+@media (min-width: 900px) {
+  /* cible le conteneur racine React */
+  #root {
+    max-width: 420px;   /* largeur utilisée comme "mobile" */
+    margin: 0 auto;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08); /* optionnel pour voir la bordure */
+    background: var(--page-bg, transparent);
+  }
+
+  /* évite que certains éléments en full‑width cassent le centrage */
+  #root > * {
+    box-sizing: border-box;
+  }
+}
+
+/* force une taille de typo stable pour SplitText (modifiable via --split-text-size) */
+.split-parent {
+  font-size: var(--split-text-size, 3rem) !important; /* change la valeur par défaut ici */
+  line-height: 1;
+  white-space: normal;
+}
+
+/* Forcer la taille du sous-titre dans la page LesArtsMonnet */
+.les-arts-monnet .project-subtitle,
+.les-arts-monnet .project-subtitle * {
+  font-size: 1.2rem !important;
+}
+
+/* Balatro background for lucasribous section */
+.lucasribous-section {
+  position: relative;
+  overflow: hidden;
+  border-radius: 3px;
+  width: 90%;
+  height: 320px;
+  margin: 0 auto;
+  padding: 0;
+  align-items: center;
+}
+
+/* wrapper that holds Balatro component (absolute, behind content) */
+.lucasribous-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none; /* allow clicks on content above */
+  display: block;
+}
+
+/* ensure the balatro canvas fills the wrapper (Balatro's .balatro-container already uses 100%/100%) */
+.lucasribous-bg .balatro-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* content sits above the background */
+.lucasribous-content {
+  position: relative;
+  z-index: 1;
+  padding: 1.5rem; /* ajuster si besoin */
+  box-sizing: border-box;
+  width: 90%;
+  margin : 0 auto;
+}
+
+/* si besoin, ajuste l'opacité / overlay pour lisibilité */
+.lucasribous-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.15); /* optionnel : léger voile pour contraste */
+  z-index: 0;
+  pointer-events: none;
+}
+
+.credit-site {
+  width: 100%;
+  padding-bottom: 1rem;
+}
+
+.lucas-row {
+  padding-bottom: 1rem;
+}

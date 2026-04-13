@@ -1,0 +1,81 @@
+0000000000000000000000000000000000000000 10a74d6128503aedac7e434659829ab872e93982 Lucasribous <luc.guillaume38@gmail.com> 1759605375 +0200	commit (initial): Version movile 1.0
+10a74d6128503aedac7e434659829ab872e93982 10a74d6128503aedac7e434659829ab872e93982 Lucasribous <luc.guillaume38@gmail.com> 1759605837 +0200	Branch: renamed refs/heads/master to refs/heads/main
+10a74d6128503aedac7e434659829ab872e93982 9c2045e86eb45e9748f267cc488e21e9a945780b Lucasribous <luc.guillaume38@gmail.com> 1759606471 +0200	commit: Fix: clean install for Vercel deploymen
+9c2045e86eb45e9748f267cc488e21e9a945780b d6f69a631bca1f35057ef14c943f337584be1dce Lucasribous <luc.guillaume38@gmail.com> 1759606885 +0200	commit: Fix: build via node to avoid vite permission issue on Vercel
+d6f69a631bca1f35057ef14c943f337584be1dce b7017c10c3bc949fbda421daed57fbd6dca52714 Lucasribous <luc.guillaume38@gmail.com> 1759607121 +0200	commit: Normalize line endings to LF
+b7017c10c3bc949fbda421daed57fbd6dca52714 0438064d93ff00c07714c9979cf1de48da238dc3 Lucasribous <luc.guillaume38@gmail.com> 1759607371 +0200	commit: Fix: switch to official Vite for Vercel build
+0438064d93ff00c07714c9979cf1de48da238dc3 e725e596fdd68ceb131a2f94367c6ed550d0c66f Lucasribous <luc.guillaume38@gmail.com> 1759640040 +0200	commit: Prepare site for Vercel deploy
+e725e596fdd68ceb131a2f94367c6ed550d0c66f e725e596fdd68ceb131a2f94367c6ed550d0c66f Lucasribous <luc.guillaume38@gmail.com> 1759640040 +0200	Branch: renamed refs/heads/main to refs/heads/main
+e725e596fdd68ceb131a2f94367c6ed550d0c66f fcf6142f51bad80d6e5576776ba71c139ee30107 Lucasribous <luc.guillaume38@gmail.com> 1759692208 +0200	commit: Ajout favicon
+fcf6142f51bad80d6e5576776ba71c139ee30107 7b73d801c28cadec0d519ea0f5d66b86fef7f891 Lucasribous <luc.guillaume38@gmail.com> 1759768795 +0200	commit: Supprime node_modules du repo et ajoute .gitignore
+7b73d801c28cadec0d519ea0f5d66b86fef7f891 eb22f1d4a911cd6b5ed08cbf54bf5b35f6ca0758 Lucasribous <luc.guillaume38@gmail.com> 1760060064 +0200	commit: Mise à jour du Header et du Marquee
+eb22f1d4a911cd6b5ed08cbf54bf5b35f6ca0758 750e105ee2c44dcc388f665642218088bfc2c29b Lucasribous <luc.guillaume38@gmail.com> 1760380383 +0200	commit: Carrousel + décor + dot
+750e105ee2c44dcc388f665642218088bfc2c29b db10b655c0468c49e6f7c05ecc12bac19b09d91e Lucasribous <luc.guillaume38@gmail.com> 1760380662 +0200	commit: update carrousel
+db10b655c0468c49e6f7c05ecc12bac19b09d91e 9930983017ce1c6bf8f22cb56dd93ff315288146 Lucasribous <luc.guillaume38@gmail.com> 1760380833 +0200	commit: update carrousel
+9930983017ce1c6bf8f22cb56dd93ff315288146 067be555cef466b967761fdfcdfa36c49bb86895 Lucasribous <luc.guillaume38@gmail.com> 1760381059 +0200	commit: update carrousel
+067be555cef466b967761fdfcdfa36c49bb86895 6cbe1da8c236a7d9f7378bac66cf32394bc889ca Lucasribous <luc.guillaume38@gmail.com> 1760382826 +0200	commit: update carrousel
+6cbe1da8c236a7d9f7378bac66cf32394bc889ca 72011622f005149d8d3f0d60c47f208a37b5de30 Lucasribous <luc.guillaume38@gmail.com> 1760383495 +0200	commit: update carrousel
+72011622f005149d8d3f0d60c47f208a37b5de30 bc65d083ec2bec2d72ce5ea2b61b3c92e5a2ab74 Lucasribous <luc.guillaume38@gmail.com> 1760385991 +0200	commit: update carrousel
+bc65d083ec2bec2d72ce5ea2b61b3c92e5a2ab74 5b4705fa1bc2ee0db5800fe1e589baf29b80d4d1 Lucasribous <luc.guillaume38@gmail.com> 1760386411 +0200	commit: Correctif CSS pour le carrousel
+5b4705fa1bc2ee0db5800fe1e589baf29b80d4d1 81d494d13d60dfc8202f4bfe4f483e6832a07ccc Lucasribous <luc.guillaume38@gmail.com> 1760402993 +0200	commit: Update Carousel.jsx + CSS
+81d494d13d60dfc8202f4bfe4f483e6832a07ccc f8fb4f61179a6a26a3f9d6c346ca508d0b6207dd Lucasribous <luc.guillaume38@gmail.com> 1760404639 +0200	commit: retour en arrière...
+f8fb4f61179a6a26a3f9d6c346ca508d0b6207dd 2fdb6246329a68848bd0de51a2dc2a82678fea83 Lucasribous <luc.guillaume38@gmail.com> 1760815966 +0200	commit: Séparation des différents composants et de leurs CSS + réintégration propre de l'ensemble
+2fdb6246329a68848bd0de51a2dc2a82678fea83 4425eda65053e05da347d3cfdba0af4512153edc Lucasribous <luc.guillaume38@gmail.com> 1760816399 +0200	commit: supression de la barre de scroll dans le carrousel
+4425eda65053e05da347d3cfdba0af4512153edc 3304d0e3a88096408d0b5d0f98c54566a150024d Lucasribous <luc.guillaume38@gmail.com> 1760820329 +0200	commit: ajout d'images au carrousel
+3304d0e3a88096408d0b5d0f98c54566a150024d d666538c70e5f7910ec3e3a4e2318b5417e492c0 Lucasribous <luc.guillaume38@gmail.com> 1760840806 +0200	commit: Ajout d'un bouton ShinyText, pour la suite du site
+d666538c70e5f7910ec3e3a4e2318b5417e492c0 05722654356d5cf6613a7f7e9da42c8e182b8d90 Lucasribous <luc.guillaume38@gmail.com> 1761190607 +0200	commit: Ajout de la page galerie pour avoir accès a tous les projets + Masonry.jsx pour afficher et accéder aux projets + ASCIIText.jsx en tant que header à la galerie
+05722654356d5cf6613a7f7e9da42c8e182b8d90 d7fdde61459745c82ceb5c9832ad392f2b49e414 Lucasribous <luc.guillaume38@gmail.com> 1761191359 +0200	commit: Changement de la typo dans le composant ASCIIText
+d7fdde61459745c82ceb5c9832ad392f2b49e414 1f9fb182be8e919f9196bbee5ef9ce0e7e99a72c Lucasribous <luc.guillaume38@gmail.com> 1761191832 +0200	commit: supressions des caractères ascii pour garder que la pixelisation
+1f9fb182be8e919f9196bbee5ef9ce0e7e99a72c e38bdf6789f065d6b264b9fd28dca6670d39590e Lucasribous <luc.guillaume38@gmail.com> 1761192000 +0200	commit: correctif asciitext
+e38bdf6789f065d6b264b9fd28dca6670d39590e 3b8e600be38a66b717b588f41317061ac780b105 Lucasribous <luc.guillaume38@gmail.com> 1761192150 +0200	commit: correctif asciitext
+3b8e600be38a66b717b588f41317061ac780b105 aa23952d0996b2d1ea983d121679879663910fbb Lucasribous <luc.guillaume38@gmail.com> 1761192607 +0200	commit: correctif asciitext
+aa23952d0996b2d1ea983d121679879663910fbb 7ebfdab32dc74566b5afaac7758eb26e7c3f6f50 Lucasribous <luc.guillaume38@gmail.com> 1761192720 +0200	commit: correctif asciitext
+7ebfdab32dc74566b5afaac7758eb26e7c3f6f50 bcd1e62fb0c525748f9fcf60777f58ef03efdd8f Lucasribous <luc.guillaume38@gmail.com> 1761192899 +0200	commit: correctif asciitext
+bcd1e62fb0c525748f9fcf60777f58ef03efdd8f 633aafefd8db323c037f218754907d4da56c3f55 Lucasribous <luc.guillaume38@gmail.com> 1761193317 +0200	commit: correctif asciitext
+633aafefd8db323c037f218754907d4da56c3f55 f3d24d27ec1e262ef748c1565b7356f2b1aefc77 Lucasribous <luc.guillaume38@gmail.com> 1761193455 +0200	commit: correctif asciitext
+f3d24d27ec1e262ef748c1565b7356f2b1aefc77 2c2a888cfb11cdce4c9a664cd43a84405ce60dce Lucasribous <luc.guillaume38@gmail.com> 1761239775 +0200	commit: correctif asciitext
+2c2a888cfb11cdce4c9a664cd43a84405ce60dce d9d92c7788c31ea0fc64475a1f3485c7f54c7503 Lucasribous <luc.guillaume38@gmail.com> 1761239844 +0200	commit: correctif asciitext
+d9d92c7788c31ea0fc64475a1f3485c7f54c7503 4ef5c11104fd712041ca7bf10d0c26bfb8cb2e39 Lucasribous <luc.guillaume38@gmail.com> 1761240240 +0200	commit: correctif asciitext
+4ef5c11104fd712041ca7bf10d0c26bfb8cb2e39 ec6747eacadea882ad6dfb2ca24e84ba85f77d4a Lucasribous <luc.guillaume38@gmail.com> 1761240365 +0200	commit: correctif asciitext
+ec6747eacadea882ad6dfb2ca24e84ba85f77d4a d36ab4014bbe83c094a3595ede015a109266a9c0 Lucasribous <luc.guillaume38@gmail.com> 1761240546 +0200	commit: correctif asciitext
+d36ab4014bbe83c094a3595ede015a109266a9c0 6ee7fe8c76d3739d6e51466825e3c4f51bd2696c Lucasribous <luc.guillaume38@gmail.com> 1761242569 +0200	commit: correctif asciitext
+6ee7fe8c76d3739d6e51466825e3c4f51bd2696c 9751400b38eddd0f8b5d58ce11fc228e44d2ba73 Lucasribous <luc.guillaume38@gmail.com> 1761242702 +0200	commit: correctif asciitext
+9751400b38eddd0f8b5d58ce11fc228e44d2ba73 55100aa3293713392a2b63e2061857a3c7d68325 Lucasribous <luc.guillaume38@gmail.com> 1761245033 +0200	commit: correctif asciitext
+55100aa3293713392a2b63e2061857a3c7d68325 39faa581a94120d6eed379c8844946413650c78c Lucasribous <luc.guillaume38@gmail.com> 1761245217 +0200	commit: correctif asciitext
+39faa581a94120d6eed379c8844946413650c78c 1dac482ec35a63129b76dcac9a724b11659506ef Lucasribous <luc.guillaume38@gmail.com> 1761267662 +0200	commit: correctif asciitext
+1dac482ec35a63129b76dcac9a724b11659506ef 43c5bd088cd8925722518dfb5093ab81aec67769 Lucasribous <luc.guillaume38@gmail.com> 1761268802 +0200	commit: correctif asciitext
+43c5bd088cd8925722518dfb5093ab81aec67769 24b734e1417814f84f1fbef73aa0beee02c97cd4 Lucasribous <luc.guillaume38@gmail.com> 1761268925 +0200	commit: correctif asciitext
+24b734e1417814f84f1fbef73aa0beee02c97cd4 f01c1c549523aa85d58578e78691525dd60cc604 Lucasribous <luc.guillaume38@gmail.com> 1761268965 +0200	commit: correctif asciitext
+f01c1c549523aa85d58578e78691525dd60cc604 0af1192e267660831ff8661dacf9d0861da0db9a Lucasribous <luc.guillaume38@gmail.com> 1761269057 +0200	commit: correctif asciitext
+0af1192e267660831ff8661dacf9d0861da0db9a 2c6ee5426a59f80f3a596c593f06fd7535b9c365 Lucasribous <luc.guillaume38@gmail.com> 1761420318 +0200	commit: Ajout des page de chaque projet + page 'les arts monnet' et 'packshot' terminée
+2c6ee5426a59f80f3a596c593f06fd7535b9c365 cd65717014d252584aa57aa06fa9b05d32fafda5 Lucasribous <luc.guillaume38@gmail.com> 1761440358 +0200	commit: Fix vidéo pas les arts monnet
+cd65717014d252584aa57aa06fa9b05d32fafda5 2bf338245a2c2a516e6098796da4d4f8bb37f7ee Lucasribous <luc.guillaume38@gmail.com> 1761676954 +0100	commit: Toutes les pages projet sont terminées + contact lucasribous
+2bf338245a2c2a516e6098796da4d4f8bb37f7ee bc1880ae8b5049a8c7c06d6b15903cd4670d5eba Lucasribous <luc.guillaume38@gmail.com> 1761677050 +0100	commit: Toutes les pages projet sont terminées + contact lucasribous
+bc1880ae8b5049a8c7c06d6b15903cd4670d5eba 7693654544fe929a781fc92fae6244d780e0846f Lucasribous <luc.guillaume38@gmail.com> 1761690377 +0100	commit: Je crois que c'est fini, il me faut encore le retour de Sabrina
+7693654544fe929a781fc92fae6244d780e0846f adf59203415be68585b730db72f0d890bc9536c6 Lucasribous <luc.guillaume38@gmail.com> 1761691165 +0100	commit: Je crois que c'est fini, il me faut encore le retour de Sabrina
+adf59203415be68585b730db72f0d890bc9536c6 3f310b7202b237ae3b6c47b083ee8fe4643613cf Lucasribous <luc.guillaume38@gmail.com> 1761691618 +0100	commit: Je crois que c'est fini, il me faut encore le retour de Sabrina
+3f310b7202b237ae3b6c47b083ee8fe4643613cf e345feabf9f8a802a77851ef1de0896744ea679a Lucasribous <luc.guillaume38@gmail.com> 1761693065 +0100	commit: Je crois que c'est fini, il me faut encore le retour de Sabrina
+e345feabf9f8a802a77851ef1de0896744ea679a f7fe8deea192ba023f511a55974531f5f2a6bd2e Lucasribous <luc.guillaume38@gmail.com> 1761694609 +0100	commit: Je crois que c'est fini, il me faut encore le retour de Sabrina
+f7fe8deea192ba023f511a55974531f5f2a6bd2e c03fa9e79d719dc9ecdad9d2d9216dce4e59420f Lucasribous <luc.guillaume38@gmail.com> 1761695094 +0100	commit: Je crois que c'est fini, il me faut encore le retour de Sabrina
+c03fa9e79d719dc9ecdad9d2d9216dce4e59420f 5c914adccd8ba38e831c732558e41c75b51ed09d Lucasribous <luc.guillaume38@gmail.com> 1761695305 +0100	commit: Je crois que c'est fini, il me faut encore le retour de Sabrina
+5c914adccd8ba38e831c732558e41c75b51ed09d f9a9a898e2256e983419affcd6dad31a34ba0433 Lucasribous <luc.guillaume38@gmail.com> 1761695628 +0100	commit: Je crois que c'est fini, il me faut encore le retour de Sabrina
+f9a9a898e2256e983419affcd6dad31a34ba0433 2d339db8fc481b8e106a71c3fea2442264e3fe87 Lucasribous <luc.guillaume38@gmail.com> 1761696289 +0100	commit: Je crois que c'est fini, il me faut encore le retour de Sabrina
+2d339db8fc481b8e106a71c3fea2442264e3fe87 2363c6d40c12686cc52e38e3035086a336a5aec2 Lucasribous <luc.guillaume38@gmail.com> 1761696882 +0100	commit: Je crois que c'est fini, il me faut encore le retour de Sabrina
+2363c6d40c12686cc52e38e3035086a336a5aec2 8040a27d992433a2e912bddfcf1f94272bba338f Lucasribous <luc.guillaume38@gmail.com> 1761700702 +0100	commit: Livré
+8040a27d992433a2e912bddfcf1f94272bba338f 043dc0169ccba2515cd2159defc0162792df7f12 Lucasribous <luc.guillaume38@gmail.com> 1769799207 +0100	commit: Màj + ajout de projets
+043dc0169ccba2515cd2159defc0162792df7f12 c2666dce777eaf64a2c54ff82192d07033f261ce Lucasribous <luc.guillaume38@gmail.com> 1769799402 +0100	commit: Màj + ajout de projets
+c2666dce777eaf64a2c54ff82192d07033f261ce 3a97bec0c98a0c6a4d94e86709305771b3e8c84c Lucasribous <luc.guillaume38@gmail.com> 1769799478 +0100	commit: Màj + ajout de projets
+3a97bec0c98a0c6a4d94e86709305771b3e8c84c 4502b7e30cb8a5c162d127974157d4c608368d9b Lucasribous <luc.guillaume38@gmail.com> 1769799647 +0100	commit: Màj + ajout de projets
+4502b7e30cb8a5c162d127974157d4c608368d9b 596b4cbc0d4d7fb92b233d4d139d7d2975336e40 Lucasribous <luc.guillaume38@gmail.com> 1769799761 +0100	commit: Màj + ajout de projets
+596b4cbc0d4d7fb92b233d4d139d7d2975336e40 d9494db33938e851d7af5888ed1cc4091670902e Lucasribous <luc.guillaume38@gmail.com> 1769800430 +0100	commit: Fix vidéo
+d9494db33938e851d7af5888ed1cc4091670902e 4d1fcd7fe855eb1feefd48cb59fb2f551cd93e7f Lucasribous <luc.guillaume38@gmail.com> 1769800704 +0100	commit: Organisation de la galerie
+4d1fcd7fe855eb1feefd48cb59fb2f551cd93e7f a1c57555f2bcae147c3545d22c41d8ab2c9b28ce Lucasribous <luc.guillaume38@gmail.com> 1769801106 +0100	commit: Navigation depuis les projets
+a1c57555f2bcae147c3545d22c41d8ab2c9b28ce 37f8676b34d7e17473408d9f532f62f0d34f1300 Lucasribous <luc.guillaume38@gmail.com> 1769801608 +0100	commit: Page threshold
+37f8676b34d7e17473408d9f532f62f0d34f1300 605d7d1fb57e10743f516939dc30479832c9a3db Lucasribous <luc.guillaume38@gmail.com> 1770321135 +0100	commit: fix vidéo
+605d7d1fb57e10743f516939dc30479832c9a3db be447e0ca4467cfcc89a0ac4fd991b4daf9a2863 Lucasribous <luc.guillaume38@gmail.com> 1770321837 +0100	commit: Vidéo La Lampe
+be447e0ca4467cfcc89a0ac4fd991b4daf9a2863 0072b8102768938a437591e0fd942f7612555f62 Lucasribous <luc.guillaume38@gmail.com> 1770322788 +0100	commit: page photoshoot
+0072b8102768938a437591e0fd942f7612555f62 1dd900d0b11011ac9bb13bb5ba1dcef7962996ae Lucasribous <luc.guillaume38@gmail.com> 1770323028 +0100	commit: fix page photoshoot
+1dd900d0b11011ac9bb13bb5ba1dcef7962996ae 59232684cf140fe076bb2647d2dbf3e30295955d Lucasribous <luc.guillaume38@gmail.com> 1770323152 +0100	commit: fix link bookcovers → photoshoot
+59232684cf140fe076bb2647d2dbf3e30295955d 5d270f1b32471f0b0ec19d62330ea87ba2649bbd Lucasribous <luc.guillaume38@gmail.com> 1771444696 +0100	commit: fix vidéo suga-suga et les-arts-monnet
+5d270f1b32471f0b0ec19d62330ea87ba2649bbd e2f3b430cc97f5488b59addf36d3361ef5248a8c Lucasribous <luc.guillaume38@gmail.com> 1771444789 +0100	commit: fix vidéo suga-suga
+e2f3b430cc97f5488b59addf36d3361ef5248a8c fd640078b4671fa285d1030d47133bc91e6f3ee8 Lucasribous <luc.guillaume38@gmail.com> 1775778942 +0200	commit: Supression des valeurs importées mais non utilisées et ajout des pages ProjetFinEtude, Visualizer

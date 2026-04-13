@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================
+   🌸 POLICE — pile système optimisée
+   - Priorité : "Helvetica Neue" / Helvetica
+   - Substitution : Arial, puis fontes système modernes
+   ============================ */
+.app-frame {
+  height: 844px;
+  width: 390px;
+  margin: 0 auto;
+}
+
+   :root {
+  --rose: #f19fd3;
+
+  /* Contrôles du carousel (modifiable) */
+  --carousel-width: 75%;       /* largeur relative par défaut du carousel wrapper */
+  --carousel-max-width: 1100px;/* largeur max du carousel wrapper */
+}
+
+/* ============================
+   🌊 GLOBAL STYLES
+   ============================ */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  @apply flex flex-col min-h-screen;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Helvetica", "Arial", "Segoe UI", Roboto, "Noto Sans", "Liberation Sans", sans-serif;
+  color: var(--rose);
+  background-image: url("../assets/background.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* background fixé */
+  background-color: #000; /* fallback */
+}
+
+.shiny-link {
+  background-color: rgba(22, 22, 22, 0.75);
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+  border-color: #f19fd3;
+  border-style: solid;
+  border-width: 1px;
+  margin-bottom: 3rem;
+}
+
+.ASCIIText {
+  padding-top: 1rem;
+  height: 20vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+/* --- background mobile fix & carousel touch behaviour --- */
+
+@media (max-width: 640px) {
+  body {
+    background-attachment: scroll; /* fixed casse l'affichage sur mobile */
+    background-size: cover;        /* cover évite les bandes noires */
+    background-position: center center;
+  }
+}
+
+/* Centre le bloc contact, le texte à 80% et le bouton en dessous */
+.contact-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.contact-text {
+  width: 80%;
+  max-width: 1100px; /* optionnel */
+  margin: 0 auto;
+  font-size: 1.125rem;
+  line-height: 1.4;
+}
+
+/* centre le lien / bouton sous le texte */
+.contact-section .shiny-link {
+  margin-top: 1rem;
+  display: inline-block;
+}
+
+/* layout for contact section */
+.lucasribous-section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 2rem auto;
+  border-radius: 3px;
+  padding: 1.5rem;
+  box-sizing: border-box;
+  color: inherit;
+  text-align: center; /* credit-site and contact-info centered */
+  overflow: hidden;   /* ensure bg respects border-radius */
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  color: white;
+}
+
+/* credit centered (already inherited text-align:center) */
+.credit-site {
+  margin: 0;
+  font-size: 0.95rem;
+  opacity: 0.95;
+}
+
+/* row that contains image (left) and description (right) */
+.lucas-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* center the row as whole */
+  gap: 1.25rem;
+}
+
+/* image left */
+.lucas-image {
+  width: 220px;       /* fixed visual size */
+  max-width: 35%;
+  height: auto;
+  display: block;
+  border-radius: 3px;
+}
+
+/* description on the right, takes remaining space and left-aligned */
+.lucas-description {
+  flex: 1 1 auto;
+  margin: 0;
+  text-align: left;
+  font-size: 1rem;
+}
+
+/* contact info centered under the row */
+.contact-info {
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+.contact-info a {
+  margin-top: 1.5rem;
+  margin-bottom: -0.2rem;
+}
+
+/* Desktop background */
+@media (min-width: 641px) {
+  body {
+    background-image: url("../assets/background-pc.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+}
