@@ -58,6 +58,8 @@ export default function DessinDigitalPage() {
             <section className="three-images-no-caption">
                 <img src={Frutiger} alt="Dessin numérique" className="project-image-1" />
                 <img src={Vitesse} alt="Dessin numérique" className="project-image-2" />
+            </section>
+            <section className="three-images-no-caption">
                 <img src={Ken} alt="Ken de Tokyo ghoul" className="project-image-3" />
                 <img src={Cyberpunk} alt="Lucy de Cyberpunk" className="project-image-4" />
             </section>

@@ -227,8 +227,8 @@
 }
 
 .three-images-no-caption > img {
-  flex: 0 0 calc((100% - (2 * var(--three-images-gap, 0.5rem))) / 3);
-  max-width: calc((100% - (2 * var(--three-images-gap, 0.5rem))) / 3);
+  flex: 0 0 calc((100% - (2 * var(--three-images-gap, 0.5rem))) / 2);
+  max-width: calc((100% - (2 * var(--three-images-gap, 0.5rem))) / 2);
   width: 100%;
   height: auto; /* same height for all images */
   object-fit: cover; /* crop to fill box; use 'contain' to avoid cropping */
