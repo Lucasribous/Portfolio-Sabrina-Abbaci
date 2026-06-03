@@ -12,7 +12,7 @@ import leftDeco from "../assets/decor-left.png";
 import rightDeco from "../assets/decor-right.png";
 import slide1 from "../assets/domestic-banana.png";
 import slide2 from "../assets/jsp3.png";
-import slide3 from "../assets/threshold-mockup.png";
+import slide3 from "../assets/anima.png";
 import slide4 from "../assets/trajectoire+calque.png";
 import slide5 from "../assets/collage-demultiplication.png";
 import slide6 from "../assets/packshot-mockup.png";
